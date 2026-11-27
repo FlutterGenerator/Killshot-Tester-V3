@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="#ff202020"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <TextView
+        android:textSize="12.0sp"
+        android:typeface="monospace"
+        android:textColor="#ffffe800"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="10.0dip"
+        android:layout_marginTop="5.0dip"
+        android:text="1.Service text(make sure to put this under any user permission in andriod manifest.xml)"
+        android:textIsSelectable="true" />
+    <TextView
+        android:textSize="10.0sp"
+        android:typeface="monospace"
+        android:textColor="#ffffffff"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="15.0dip"
+        android:layout_marginTop="50.0dip"
+        android:text="&lt;uses-permission android:name=&quot;android.permission.SYSTEM_ALERT_WINDOW&quot; />"
+        android:textIsSelectable="true" />
+    <TextView
+        android:textSize="13.0sp"
+        android:typeface="monospace"
+        android:textColor="#ffffe800"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="10.0dip"
+        android:layout_marginTop="90.0dip"
+        android:text="2.Floating text(make sure to put this in above application in andriod manifest.xml)"
+        android:textIsSelectable="true" />
+    <TextView
+        android:textSize="10.0sp"
+        android:typeface="monospace"
+        android:textColor="#ffffffff"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="15.0dip"
+        android:layout_marginTop="129.0dip"
+        android:text="&lt;service      android:name=&quot;Killshot.Tester.launcher.FloatingModMenuService&quot;   android:enabled=&quot;true&quot;   android:exported=&quot;false&quot;   android:stopWithTask=&quot;true&quot; />"
+        android:textIsSelectable="true" />
+    <TextView
+        android:textSize="13.0sp"
+        android:typeface="monospace"
+        android:textColor="#ffffe800"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="10.0dip"
+        android:layout_marginTop="170.0dip"
+        android:text="3.Add this text in the main activity of the game"
+        android:textIsSelectable="true" />
+    <TextView
+        android:textSize="10.0sp"
+        android:typeface="monospace"
+        android:textColor="#ffffffff"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="15.0dip"
+        android:layout_marginTop="200.0dip"
+        android:text="invoke-static {p0}, LKillshot/Tester/MainActivity;->Start(Landroid/content/Context;)V"
+        android:textIsSelectable="true" />
+    <TextView
+        android:textSize="13.0sp"
+        android:typeface="monospace"
+        android:textColor="#ff17ef00"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="8.0dip"
+        android:layout_marginTop="230.0dip"
+        android:text="You can message on telegram for bugs and knowledge on how to use it"
+        android:textIsSelectable="true" />
+    <TextView
+        android:textSize="13.0sp"
+        android:typeface="monospace"
+        android:textColor="#ff17ef00"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="8.0dip"
+        android:layout_marginTop="270.0dip"
+        android:text="Message me at telegram if u have any problem (https://t.me/killshotmods)"
+        android:textIsSelectable="true" />
+    <TextView
+        android:textSize="13.0sp"
+        android:typeface="monospace"
+        android:textColor="#ffffe800"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginLeft="60.0dip"
+        android:layout_marginTop="350.0dip"
+        android:text="Gamer Killshot offset tester V3"
+        android:textIsSelectable="true" />
+</FrameLayout>
